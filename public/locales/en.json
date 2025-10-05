@@ -1,0 +1,43 @@
+{
+  "login": "Login",
+  "enter_name": "Enter Your Name",
+  "login_btn": "LOGIN",
+  "weather_dashboard": "Weather Dashboard",
+  "two_weeks_forecast": "2 Weeks Forecast",
+  "settings": "Settings",
+  "language": "Language",
+  "mode": "Mode",
+  "light": "Light",
+  "dark": "Dark",
+  "exit": "Exit",
+  "search": "Search Your Location",
+  "navbarTitle": "Weather Dashboard",
+  "temp_chart": "Average Monthly Temprature",
+  "clear": "Clear",
+  "cloudy": "Cloudy",
+  "clouds": "Cloudy",
+  "rain": "Rain",
+  "thunder": "Thunder",
+  "partly_cloudy": "Partly Cloudy",
+  "haze": "Haze",
+
+  "tehran": "Tehran",
+  "mashhad": "Mashhad",
+  "isfahan": "Isfahan",
+  "shiraz": "Shiraz",
+  "tabriz": "Tabriz",
+  "karaj": "Karaj",
+  "ahvaz": "Ahvaz",
+  "kermanshah": "Kermanshah",
+  "qom": "Qom",
+  "yazd": "Yazd",
+
+  "forecast": "2 Weeks ForeCast",
+
+  "footer_text": "All rights of this site are reserved for Nadin Sadr Aria Engineering Company.",
+  "contact_us": "contact us",
+
+  "invalid_city": "city not found",
+  "back_home": "Back to login",
+  "error": "Error"
+}

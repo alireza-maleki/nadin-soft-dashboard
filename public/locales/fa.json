@@ -1,0 +1,42 @@
+{
+  "login": "ورود",
+  "enter_name": "نام خود را وارد کنید",
+  "login_btn": "ورود",
+  "weather_dashboard": "داشبورد هواشناسی",
+  "two_weeks_forecast": "پیش‌بینی دو هفته‌ای",
+  "language": "زبان",
+  "mode": "حالت",
+  "light": "روشن",
+  "dark": "تاریک",
+  "exit": "خروج",
+  "search": "مکان مورد نظر را جستجو کنید",
+  "navbarTitle": "داشبورد آب و هوا",
+  "temp_chart": "میانگین دمای ماهانه",
+  "clear": "آفتابی",
+  "cloudy": "ابری",
+  "clouds": "ابری",
+  "rain": "بارانی",
+  "thunder": "رعد و برق",
+  "partly_cloudy": "نیمه ابری",
+  "haze": "مه و گرد غبار",
+
+  "tehran": "تهران",
+  "mashhad": "مشهد",
+  "isfahan": "اصفهان",
+  "shiraz": "شیراز",
+  "tabriz": "تبریز",
+  "karaj": "کرج",
+  "ahvaz": "اهواز",
+  "kermanshah": "کرمانشاه",
+  "qom": "قم",
+  "yazd": "یزد",
+
+  "forecast": "پیش بینی ۲ هفته",
+
+  "footer_text": "همه حقوق این سایت برای شرکت مهندسی نادین صدر آریا محفوظ است.",
+  "contact_us": "تماس با ما",
+
+  "invalid_city": "شهر مورد نظر یافت نشد",
+  "back_home": "برگشت به ورود",
+  "error": "خطا"
+}
